@@ -138,7 +138,7 @@ elif PROBLEM == "nonconvex_linear" or PROBLEM == "nonconvex_nonlinear":
     BATCH_SIZE = 200
 
 # Data generation settings (only relevant for function fitting / inequality fitting)
-DATA_TRAINING = 1000
+DATA_TRAINING = 100
 DATA_TEST = 100000
 LEFT_LIMIT = -2.0
 RIGHT_LIMIT = 2.0

@@ -12,7 +12,7 @@ authors:
   - family-names: Schweidtmann
     given-names: Artur M.
     affiliation: Delft University of Technology
-version: 2.0.0
+version: 2.0.1
 license: MIT
 repository-code: "https://github.com/process-intelligence-research/ENFORCE"
 url: "https://github.com/process-intelligence-research/ENFORCE"

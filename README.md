@@ -7,6 +7,7 @@
 ![ENFORCE graphical abstract](https://raw.githubusercontent.com/process-intelligence-research/ENFORCE/main/static/ENFORCE_graphical_abstract.png)
 
 [![arXiv](https://img.shields.io/badge/arXiv-2502.06774-b31b1b.svg)](https://arxiv.org/abs/2502.06774)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25867593.svg)](https://doi.org/10.5281/zenodo.25867593)
 [![PyPI](https://img.shields.io/pypi/v/enforce-nn.svg)](https://pypi.org/project/enforce-nn/)
 [![GitHub release](https://img.shields.io/github/v/release/process-intelligence-research/ENFORCE.svg)](https://github.com/process-intelligence-research/ENFORCE/releases)
 [![Coverage](https://raw.githubusercontent.com/process-intelligence-research/ENFORCE/badges/coverage.svg)](https://github.com/process-intelligence-research/ENFORCE/actions)
@@ -36,7 +37,7 @@ If you use ENFORCE in your work, please cite the [paper](https://arxiv.org/abs/2
 }
 ```
 
-To refer to a specific version of the software, cite the repository: the "Cite this repository" button on GitHub gives the metadata from [`CITATION.cff`](https://github.com/process-intelligence-research/ENFORCE/blob/main/CITATION.cff), including the version.
+The software is archived on Zenodo: [10.5281/zenodo.25867593](https://doi.org/10.5281/zenodo.25867593) always resolves to the latest version, and each release has its own DOI there. To refer to a specific version of the software, cite the repository: the "Cite this repository" button on GitHub gives the metadata from [`CITATION.cff`](https://github.com/process-intelligence-research/ENFORCE/blob/main/CITATION.cff), including the version.
 
 ## Installation
 

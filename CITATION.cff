@@ -13,6 +13,10 @@ authors:
     given-names: Artur M.
     affiliation: Delft University of Technology
 version: 2.0.1
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25867593
+    description: Zenodo DOI for all versions of the software
 license: MIT
 repository-code: "https://github.com/process-intelligence-research/ENFORCE"
 url: "https://github.com/process-intelligence-research/ENFORCE"

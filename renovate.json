@@ -25,6 +25,38 @@
       ],
       "dependencyDashboardApproval": true,
       "automerge": false
+    },
+    {
+      "description": "Major updates of development tools and GitHub Actions never reach users: merged once the tests pass",
+      "matchDepTypes": [
+        "dependency-groups"
+      ],
+      "groupName": "major updates of development tools",
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "dependencyDashboardApproval": false,
+      "automerge": true
+    },
+    {
+      "description": "Major updates of development tools and GitHub Actions never reach users: merged once the tests pass",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "groupName": "major updates of GitHub Actions",
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "dependencyDashboardApproval": false,
+      "automerge": true
+    },
+    {
+      "description": "A new Python version is a decision of its own",
+      "matchPackageNames": [
+        "python"
+      ],
+      "groupName": "Python version",
+      "automerge": false
     }
   ]
 }
